@@ -12,7 +12,7 @@
 
 <img src="assets/signal-loop.gif" alt="Animated NonceSense signal scan" width="100%">
 
-[GitHub](https://github.com/modithakolli) · [LinkedIn](https://www.linkedin.com/in/moditha-k/) · [Medium](https://modithak.medium.com)
+[GitHub](https://github.com/modithakolli) · [LinkedIn](https://www.linkedin.com/in/moditha-k/) · [Portfolio](https://modithakolli.github.io/) . [Medium](https://modithak.medium.com)
 
 </div>
 
@@ -91,7 +91,7 @@ An offline GRE vocabulary game for Android, with 550 words, 55 levels, interacti
 </tr>
 </table>
 
-> These are selected projects, not claims of production readiness. Each repository documents its own scope, validation status and limitations.
+> Each repository documents its own scope, validation status and limitations.
 
 ## / 02 — What I work with
 
@@ -118,9 +118,10 @@ I write about ideas and lessons from building and learning.
 
 ## / 05 — Elsewhere
 
-- LinkedIn: [moditha-k](https://www.linkedin.com/in/moditha-k/)
-- Medium: [modithak.medium.com](https://modithak.medium.com)
-- GitHub: [@modithakolli](https://github.com/modithakolli)
+- LinkedIn: [Moditha](https://www.linkedin.com/in/moditha-k/)
+- Portfolio: [Portfolio](https://modithakolli.github.io/)
+- Medium: [modithak](https://modithak.medium.com)
+- GitHub: [modithakolli](https://github.com/modithakolli)
 
 ---
 
