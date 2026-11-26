@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220">
+<rect width="960" height="220" fill="#0a0c0d"/>
+<g fill="none" stroke="#b1ff2a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(55 45)"><path d="M0 25 35 0l35 25v45H0z"/><path d="M18 70V42h34v28M27 52h16"/></g>
+<g transform="translate(190 45)"><circle cx="35" cy="35" r="30"/><path d="M5 35h60M35 5c16 18 16 42 0 60M35 5c-16 18-16 42 0 60"/></g>
+<g transform="translate(325 45)"><path d="M0 10h70v50H0zM12 25h46M12 37h32M12 49h40"/><path d="M55 60v14"/></g>
+<g transform="translate(460 45)"><path d="M35 0 65 17v36L35 70 5 53V17z"/><path d="m20 36 10 10 21-24"/></g>
+<g transform="translate(595 45)"><path d="M35 0v70M0 35h70M10 10l50 50M60 10 10 60"/><circle cx="35" cy="35" r="11"/></g>
+<g transform="translate(730 45)"><path d="M5 15h60v40H5zM15 25h40M15 37h25M15 49h32"/><path d="M50 55 67 72"/></g>
+</g>
+<g fill="#eee7d5" font-family="monospace" font-size="13" text-anchor="middle">
+<text x="90" y="150">BUILD</text><text x="225" y="150">NETWORK</text><text x="360" y="150">RESEARCH</text><text x="495" y="150">VERIFY</text><text x="630" y="150">EXPLORE</text><text x="765" y="150">DOCUMENT</text>
+</g>
+<text x="900" y="195" fill="#b1ff2a" font-family="monospace" font-size="10" text-anchor="end">N / S — ICON SET 01</text>
+</svg>
